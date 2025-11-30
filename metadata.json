@@ -1,0 +1,8 @@
+{
+  "name": "NanoBooth AI",
+  "description": "A next-generation web photo booth powered by Gemini 2.5 Flash Image ('Nano Banana'). Capture photos, apply AI-driven edits via text prompts, and find pose inspiration with Google Search.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
